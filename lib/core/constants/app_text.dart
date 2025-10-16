@@ -6,7 +6,17 @@ abstract final class AppText {
   static const myAdvertisements = "أعلاناتى";
   static const myProfile = "حسابى";
 
-  //Exceptions
+  // Home Screen
+  static const String exploreOffers = "أستكشف العروض";
+  static const String all = "الكل";
+  static const String freeShipping = "شحن مجانى";
+  static const String forAnyOffer = "لأى عرض تطلبه دلوقتى !";
+  static const String sold = "تم بيع";
+  static const String emptyCategoriesMessage = "لا توجد فئات متاحة";
+  static const String emptyCategoriesTypeMessage = "لا توجد انواع فئات متاحة";
+  static const String emptyProductsMessage = "لا توجد منتجات متاحة";
+
+  // Exceptions
   static const tableNotFound = "Database table not found.";
   static const querySyntaxError = "There was a syntax error in the SQL query.";
   static const constraintFailed = "A database constraint was violated.";
