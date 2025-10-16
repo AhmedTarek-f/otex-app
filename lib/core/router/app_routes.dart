@@ -1,0 +1,17 @@
+import 'package:flutter/material.dart';
+import 'package:otex_app/core/router/route_names.dart';
+import 'package:otex_app/presentation/otex_bottom_navigation/views/otex_bottom_navigation_view.dart';
+
+abstract class AppRoutes {
+  static Route<dynamic>? onGenerateRoute(RouteSettings settings) {
+    switch (settings.name) {
+      case RouteNames.otexBottomNavigation:
+        return MaterialPageRoute(
+          builder: (_) => const OtexBottomNavigationView(),
+        );
+
+      default:
+        return null;
+    }
+  }
+}
