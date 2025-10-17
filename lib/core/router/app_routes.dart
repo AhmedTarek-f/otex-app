@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:otex_app/core/router/route_names.dart';
 import 'package:otex_app/presentation/otex_bottom_navigation/views/otex_bottom_navigation_view.dart';
+import 'package:otex_app/presentation/profile/views/profile_view.dart';
 
 abstract class AppRoutes {
   static Route<dynamic>? onGenerateRoute(RouteSettings settings) {
@@ -9,6 +10,9 @@ abstract class AppRoutes {
         return MaterialPageRoute(
           builder: (_) => const OtexBottomNavigationView(),
         );
+
+      case RouteNames.profile:
+        return MaterialPageRoute(builder: (_) => const ProfileView());
 
       default:
         return null;

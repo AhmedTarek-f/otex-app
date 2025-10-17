@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:otex_app/core/constants/app_icons.dart';
 import 'package:otex_app/core/constants/app_text.dart';
+import 'package:otex_app/core/router/route_names.dart';
 import 'package:otex_app/presentation/otex_bottom_navigation/views/widgets/build_nav_item.dart';
 import 'package:otex_app/presentation/otex_bottom_navigation/views_model/otex_bottom_navigation_cubit.dart';
 import 'package:otex_app/presentation/otex_bottom_navigation/views_model/otex_bottom_navigation_intent.dart';
@@ -64,9 +65,7 @@ class OtexBottomNavigationBar extends StatelessWidget {
               label: AppText.myProfile,
               icon: AppIcons.accountCircle,
               index: 4,
-              onTap: () => otexBottomNavCubit.doIntent(
-                intent: const ChangeIndexIntent(index: 4),
-              ),
+              onTap: () => Navigator.of(context).pushNamed(RouteNames.profile),
             ),
           ],
         ),

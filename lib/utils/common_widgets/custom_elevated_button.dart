@@ -25,11 +25,11 @@ class CustomElevatedButton extends StatelessWidget {
   final Widget? child;
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
     return ElevatedButton(
       style: ElevatedButton.styleFrom(
         elevation: 0,
-        backgroundColor:
-            backgroundColor ?? Theme.of(context).colorScheme.primary,
+        backgroundColor: backgroundColor ?? theme.colorScheme.primary,
         shadowColor: Colors.transparent,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(100.r),
@@ -42,7 +42,12 @@ class CustomElevatedButton extends StatelessWidget {
           ? FittedBox(
               child: Text(
                 buttonTitle,
-                style: titleStyle ?? Theme.of(context).textTheme.labelLarge,
+                style:
+                    titleStyle ??
+                    theme.textTheme.labelLarge?.copyWith(
+                      fontWeight: FontWeight.bold,
+                      color: theme.colorScheme.secondary,
+                    ),
               ),
             )
           : child,

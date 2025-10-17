@@ -20,4 +20,5 @@ abstract final class AppIcons {
   static const String premium = "assets/icons/premium.svg";
   static const String rocket = "assets/icons/rocket.svg";
   static const String shoppingCart = "assets/icons/shopping_cart.svg";
+  static const String rightArrow = "assets/icons/right_arrow.svg";
 }

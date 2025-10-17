@@ -15,6 +15,26 @@ abstract final class AppText {
   static const String emptyCategoriesMessage = "لا توجد فئات متاحة";
   static const String emptyCategoriesTypeMessage = "لا توجد انواع فئات متاحة";
   static const String emptyProductsMessage = "لا توجد منتجات متاحة";
+  static const String doubleTheViews = "ضعف عدد\nالمشاهدات";
+
+  // Profile Screen
+  static const String choosePackage = "أختر الباقات اللى تناسبك";
+  static const String chooseSuitablePackage =
+      "أختار من باقات التمييز بل أسفل اللى تناسب أحتياجاتك";
+  static const String emptyPackagesMessage = "لا توجد باقات متاحة";
+  static const String advertisementValidity = "صلاحية الأعلان";
+  static const String day = "يوم";
+  static const String moveUpTheList = "رفع لأعلى القائمة كل";
+  static const String installedSanitaryContractor = "تثبيت فى مقاول صحى";
+  static const String withinNextHours = "( خلال ال48 ساعة القادمة )";
+  static const String appearanceInEgypt = "ظهور فى كل محافظات مصر";
+  static const String featuredAd = "أعلان مميز";
+  static const String installedSanitaryContractorInJahra =
+      "تثبيت فى مقاول صحى فى \nالجهراء";
+  static const String packagesTailoredToYou = "باقات مخصصة لك";
+  static const String contactUs = "تواصل معنا لأختيار الباقة المناسبة لك";
+  static const String salesTeam = "فريق المبيعات";
+  static const String next = "التالى";
 
   // Exceptions
   static const tableNotFound = "Database table not found.";

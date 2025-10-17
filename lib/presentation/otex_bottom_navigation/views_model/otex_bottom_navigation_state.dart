@@ -19,12 +19,7 @@ final class OtexBottomNavigationState extends Equatable {
         style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
       ),
     ),
-    Center(
-      child: Text(
-        "Profile Screen",
-        style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold),
-      ),
-    ),
+    RSizedBox(),
   ];
   final int currentIndex;
   const OtexBottomNavigationState({this.currentIndex = 0});
