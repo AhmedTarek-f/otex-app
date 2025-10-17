@@ -11,7 +11,7 @@ import 'package:otex_app/domain/entities/product/product_entity.dart';
 import 'package:sqflite/sqflite.dart';
 
 @Injectable(as: HomeLocalDataSource)
-class HomeLocalDataSourceImpl implements HomeLocalDataSource {
+final class HomeLocalDataSourceImpl implements HomeLocalDataSource {
   final Database _database;
   const HomeLocalDataSourceImpl(this._database);
 

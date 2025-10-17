@@ -7,7 +7,7 @@ import 'package:otex_app/domain/entities/product/product_entity.dart';
 import 'package:otex_app/domain/repositories/home/home_repository.dart';
 
 @Injectable(as: HomeRepository)
-class HomeRepositoryImpl implements HomeRepository {
+final class HomeRepositoryImpl implements HomeRepository {
   final HomeLocalDataSource _homeLocalDataSource;
   const HomeRepositoryImpl(this._homeLocalDataSource);
 

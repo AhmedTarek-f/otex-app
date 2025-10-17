@@ -71,9 +71,11 @@ class ProductItem extends StatelessWidget {
                             child: Text(
                               productData.price,
                               style: theme.textTheme.bodyLarge?.copyWith(
+                                fontFamily: "Inter",
                                 color: theme.colorScheme.onSecondary.withValues(
-                                  alpha: 0.5,
+                                  alpha: 0.4,
                                 ),
+                                decoration: TextDecoration.lineThrough,
                               ),
                               overflow: TextOverflow.ellipsis,
                               maxLines: 1,
