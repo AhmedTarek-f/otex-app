@@ -26,7 +26,7 @@ class CustomTextFormField extends StatelessWidget {
     this.prefixIconConstraints,
     required this.label,
     this.labelStyle,
-    this.borderRadius = 4,
+    this.borderRadius = 8,
     this.disabledBorderColor,
     this.isReadOnly = false,
     this.floatingLabelBehavior = FloatingLabelBehavior.auto,
@@ -91,7 +91,9 @@ class CustomTextFormField extends StatelessWidget {
           borderRadius: borderRadius,
         ),
         enabledBorder: buildOutlinedBorder(
-          borderColor: Theme.of(context).colorScheme.onSecondary,
+          borderColor: Theme.of(
+            context,
+          ).colorScheme.onSecondary.withValues(alpha: 0.1),
           borderRadius: borderRadius,
         ),
         focusedErrorBorder: buildOutlinedBorder(

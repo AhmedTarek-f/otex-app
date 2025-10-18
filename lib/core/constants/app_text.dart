@@ -36,6 +36,37 @@ abstract final class AppText {
   static const String salesTeam = "فريق المبيعات";
   static const String next = "التالى";
 
+  // Filter Screen
+  static const String filter = "فلترة";
+  static const String backToDefault = "رجوع للأفتراضى";
+  static const String category = "الفئة";
+  static const String realEstate = "عقارات";
+  static const String villasForSale = "فلل البيع";
+  static const String change = "تغيير";
+  static const String theSite = "الموقع";
+  static const String egypt = "مصر";
+  static const String monthlyInstallments = "الأقساط الشهرية";
+  static const String type = "النوع";
+  static const String twinHouse = "توين هاوس";
+  static const String townHouse = "تاون هاوس";
+  static const String detachedVilla = "فيلا منفصلة";
+  static const String numberOfRooms = "عدد الغرف";
+  static const String fourRooms = "4 غرف";
+  static const String fiveRoomsPlus = "5 غرف+";
+  static const String twoRooms = "غرفتين";
+  static const String threeRooms = "3 غرف";
+  static const String thePrice = "السعر";
+  static const String lowestPrice = "أقل سعر";
+  static const String maximumPrice = "أقصى سعر";
+  static const String paymentMethod = "طريقة الدفع";
+  static const String any = "أى";
+  static const String installment = "تقسيط";
+  static const String cash = "كاش";
+  static const String propertyCondition = "حالة العقار";
+  static const String ready = "جاهز";
+  static const String underConstruction = "قيد الأنشاء";
+  static const String viewResults = "شاهد 10,000+ نتائج";
+
   // Exceptions
   static const tableNotFound = "Database table not found.";
   static const querySyntaxError = "There was a syntax error in the SQL query.";
