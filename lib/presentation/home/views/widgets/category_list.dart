@@ -18,7 +18,7 @@ class CategoryList extends StatelessWidget {
         if (state.categoriesStatus.isSuccess) {
           return (state.categoriesStatus.data?.isNotEmpty ?? false)
               ? RSizedBox(
-                  height: 41.h,
+                  height: 41,
                   child: ListView.separated(
                     physics: const BouncingScrollPhysics(),
                     scrollDirection: Axis.horizontal,
@@ -31,7 +31,7 @@ class CategoryList extends StatelessWidget {
                   ),
                 )
               : RSizedBox(
-                  height: 41.h,
+                  height: 41,
                   child: Center(
                     child: Text(
                       AppText.emptyCategoriesMessage,
